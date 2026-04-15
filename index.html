@@ -27,11 +27,11 @@
                 <div class="social-card">
                     <h3>Social Media</h3>
                     <div class="social-links">
-                        <a href="#" class="social-item facebook-btn" id="facebookBtn">
+                        <a href="https://www.facebook.com/le.quoc.khanh.372767/" class="social-item facebook-btn" id="facebookBtn" target="_blank" rel="noreferrer noopener">
                             <i class="fab fa-facebook-f"></i>
                             <span>Facebook</span>
                         </a>
-                        <a href="#" class="social-item zalo-btn" id="zaloBtn">
+                        <a href="https://zalo.me/383367830" class="social-item zalo-btn" id="zaloBtn" target="_blank" rel="noreferrer noopener">
                             <i class="fas fa-comment"></i>
                             <span>Zalo</span>
                         </a>
@@ -67,22 +67,27 @@
                 <div class="action-grid">
                     <div class="action-card gift-action">
                         <div class="action-icon">
-                            <i class="fas fa-gift"></i>
+                            <img src="https://png.pngtree.com/png-clipart/20240810/original/pngtree-3d-gift-box-png-image_15740142.png" alt="Gift box icon">
                         </div>
-                        <div>
-                            <h4>Quà Tặng</h4>
-                            <p>Gửi món quà kỹ thuật số bằng một lần bấm.</p>
-                        </div>
+                        <h4>Donate cho Khánh</h4>
+                        <button class="small-btn" id="donateBtn">Donate</button>
                     </div>
                     <div class="action-card activity-action">
                         <div class="action-icon">
-                            <i class="fas fa-gamepad"></i>
+                            <img src="https://png.pngtree.com/png-clipart/20250415/original/pngtree-colorful-game-controller-toys-for-kids-and-gamers-png-image_20810545.png" alt="Game icon">
                         </div>
-                        <div>
-                            <h4>Hoạt Động</h4>
-                            <p>Khám phá thêm trải nghiệm tương tác.</p>
-                        </div>
+                        <h4>Trò chơi</h4>
+                        <button class="small-btn" id="startGameBtn">Chơi Dino</button>
                     </div>
+                </div>
+                <div class="game-card" id="gameCard">
+                    <div class="game-header">Chrome Dino Run</div>
+                    <canvas id="dinoCanvas" width="480" height="140"></canvas>
+                    <div class="game-info">
+                        <span id="scoreDisplay">Score: 0</span>
+                        <button class="small-btn" id="restartGameBtn">Chơi lại</button>
+                    </div>
+                    <div class="game-hint">Nhấn phím mũi tên lên hoặc cách để nhảy</div>
                 </div>
             </section>
         </main>
