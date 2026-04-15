@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">Digital Profile</div>
+        </header>
+
+        <main class="dashboard">
+            <section class="left-panel">
+                <div class="profile-card">
+                    <div class="profile-image">
+                        <img src="https://scontent.fhan5-10.fna.fbcdn.net/v/t39.30808-6/462798605_1272707567246924_265647985757543268_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeFNmo4pX9AGQ3XiDvPP4aIxkFhVYwYm-umQWFVjBib66Tgq9mdXqFBRNE8cLpzz5yTl61U2vrgqYXdBKKKyAU-c&_nc_ohc=OD0cHM3nJAAQ7kNvwFeb90m&_nc_oc=Ado5S8Sn1uIF6D2TSSxKXsECbSL5J-x3uGZruyhjm_ZJGAGTt1l-VY0omHG5ZWo2lOs&_nc_zt=23&_nc_ht=scontent.fhan5-10.fna&_nc_gid=dk8-Foydss-yfoj8TQpVLA&_nc_ss=7a3a8&oh=00_Af3_lAZQWoS0LR0g8BPbBP5i9DL1ACOhEdGL61KhVctfIw&oe=69E4CC25" alt="Ảnh đại diện" id="profileImg">
+                    </div>
+                    <h1 id="name">Họ và Tên</h1>
+                    <p id="position">Chức vụ tại JOYWORK</p>
+                    <button class="gift-btn" id="giftBtn">Tặng quà</button>
+                </div>
+
+                <div class="social-card">
+                    <h3>Social Media</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-item facebook-btn" id="facebookBtn">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-item zalo-btn" id="zaloBtn">
+                            <i class="fas fa-comment"></i>
+                            <span>Zalo</span>
+                        </a>
+                        <a href="#" class="social-item twitter-btn">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="#" class="social-item linkedin-btn" id="linkedinBtn">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="right-panel">
+                <div class="message-card">
+                    <div class="card-header">
+                        <h2>Để lại lời nhắn cho chúng tôi</h2>
+                    </div>
+                    <form id="messageForm">
+                        <label for="senderName">Tên của bạn:</label>
+                        <input type="text" id="senderName" placeholder="Nhập tên" required>
+
+                        <label for="messageText">Lời nhắn:</label>
+                        <textarea id="messageText" placeholder="Viết lời nhắn của bạn..." required></textarea>
+
+                        <button type="submit">Gửi</button>
+                    </form>
+                    <div id="messagesList"></div>
+                </div>
+
+                <div class="action-grid">
+                    <div class="action-card gift-action">
+                        <div class="action-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <div>
+                            <h4>Quà Tặng</h4>
+                            <p>Gửi món quà kỹ thuật số bằng một lần bấm.</p>
+                        </div>
+                    </div>
+                    <div class="action-card activity-action">
+                        <div class="action-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div>
+                            <h4>Hoạt Động</h4>
+                            <p>Khám phá thêm trải nghiệm tương tác.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <canvas id="fireworksCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
